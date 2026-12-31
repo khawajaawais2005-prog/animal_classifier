@@ -26,4 +26,4 @@ The photo is resized with padding to 384×384 pixels and passed to EfficientNetV
 - Blurry photos, or photos with several animals, may give poor results.
 
 ## Author
-**Ayesha Saif**
+**Awais Tahir**
